@@ -1,0 +1,11 @@
+.env
+.venv/
+.pgdata/
+.npm-cache/
+.tool-temp/
+*.log
+__pycache__/
+.pytest_cache/
+node_modules/
+dist/
+pytest-cache-files-*/
